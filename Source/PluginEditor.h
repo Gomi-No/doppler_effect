@@ -14,20 +14,34 @@
 //==============================================================================
 /**
 */
-class DopperEffectAudioProcessorEditor  : public juce::AudioProcessorEditor
+class DopplerEffectAudioProcessorEditor  : public juce::AudioProcessorEditor
 {
 public:
-    DopperEffectAudioProcessorEditor (DopperEffectAudioProcessor&);
-    ~DopperEffectAudioProcessorEditor() override;
+    DopplerEffectAudioProcessorEditor (DopplerEffectAudioProcessor&);
+    ~DopplerEffectAudioProcessorEditor() override;
 
     //==============================================================================
     void paint (juce::Graphics&) override;
     void resized() override;
 
 private:
-    // This reference is provided as a quick way for your editor to
-    // access the processor object that created it.
-    DopperEffectAudioProcessor& audioProcessor;
 
-    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (DopperEffectAudioProcessorEditor)
+    DopplerEffectAudioProcessor& audioProcessor;
+
+	juce::Slider velocitySlider;
+	juce::Label velocityLabel;
+	juce::Slider peakGainSlider;
+	juce::Label peakGainLabel;
+	juce::Slider distanceSlider;
+	juce::Label distanceLabel;
+	juce::Slider airDumpSlider;
+	juce::Label airDumpLabel;
+
+    using SliderAttachment = juce::AudioProcessorValueTreeState::SliderAttachment;
+	std::unique_ptr<SliderAttachment> velocityAttachment;
+	std::unique_ptr<SliderAttachment> peakGainAttachment;
+	std::unique_ptr<SliderAttachment> distanceAttachment;
+	std::unique_ptr<SliderAttachment> airDumpAttachment;
+
+    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (DopplerEffectAudioProcessorEditor)
 };

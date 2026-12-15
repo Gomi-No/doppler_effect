@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<JUCERPROJECT id="dbcduq" name="DopperEffect" projectType="audioplug" useAppConfig="0"
+<JUCERPROJECT id="dbcduq" name="DopplerEffect" projectType="audioplug" useAppConfig="0"
               addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" pluginFormats="buildVST3">
-  <MAINGROUP id="HKQovK" name="DopperEffect">
+  <MAINGROUP id="HKQovK" name="DopplerEffect">
     <GROUP id="{A7D3C72E-D353-A666-07AF-E0AA3517B2A1}" name="Source">
       <FILE id="TWhZ0i" name="PluginProcessor.cpp" compile="1" resource="0"
             file="Source/PluginProcessor.cpp"/>
@@ -11,6 +11,8 @@
       <FILE id="mi84ti" name="PluginEditor.cpp" compile="1" resource="0"
             file="Source/PluginEditor.cpp"/>
       <FILE id="rj0opq" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="aoF2Jx" name="DelayLine.cpp" compile="1" resource="0" file="Source/DelayLine.cpp"/>
+      <FILE id="typoAr" name="DelayLine.h" compile="0" resource="0" file="Source/DelayLine.h"/>
     </GROUP>
   </MAINGROUP>
   <MODULES>
